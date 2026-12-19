@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 · 坐标未收录 · ELSA GAME HUB</title>
+<meta name="theme-color" content="#07080b" />
+<style>
+  :root {
+    --bg: #07080b;
+    --border: rgba(255, 255, 255, 0.09);
+    --text: #f4f5f7;
+    --secondary: #98a0ae;
+    --muted: #5d6472;
+    --amber: #f59e0b;
+    --amber-bright: #fbbf24;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    display: grid;
+    place-items: center;
+    padding: 28px;
+    background:
+      radial-gradient(64% 50% at 50% 24%, rgba(245, 158, 11, 0.1), transparent 70%),
+      radial-gradient(50% 45% at 20% 85%, rgba(56, 189, 248, 0.07), transparent 70%),
+      var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    text-align: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  .card {
+    max-width: 480px;
+    width: 100%;
+    padding: 40px 32px;
+    border-radius: 22px;
+    background: rgba(15, 17, 24, 0.78);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 32px 80px -24px rgba(0, 0, 0, 0.85);
+  }
+  .kicker {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--amber-bright);
+    margin-bottom: 14px;
+  }
+  .code {
+    font-size: clamp(68px, 16vw, 112px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 0.96;
+    background: linear-gradient(105deg, #ffffff 15%, #fde68a 60%, #f59e0b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  h1 {
+    margin: 18px 0 10px;
+    font-size: 20px;
+    font-weight: 700;
+  }
+  p {
+    color: var(--secondary);
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 26px;
+    padding: 13px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: #090a0e;
+    background: linear-gradient(135deg, #fde68a, var(--amber));
+    box-shadow: 0 12px 30px -10px rgba(245, 158, 11, 0.65);
+    transition: transform 0.2s ease, filter 0.2s ease;
+  }
+  a:hover { transform: translateY(-2px); filter: brightness(1.06); }
+  .hint {
+    margin-top: 22px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="kicker">SIGNAL LOST // SECTOR UNKNOWN</span>
+    <div class="code">404</div>
+    <h1>这片星域尚未收录</h1>
+    <p>你访问的坐标不存在或已迁移。返回游戏港首页，直接启动在线作品。</p>
+    <a href="/">返回游戏港 →</a>
+    <div class="hint">game.zjzsenergy.com</div>
+  </main>
+</body>
+</html>

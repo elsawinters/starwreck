@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+._*
+
+# Local tools
+.workbuddy/
+
+# Release archives
+starwreck_wanderer_v2.0_release.zip
